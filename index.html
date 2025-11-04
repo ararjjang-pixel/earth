@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GreenNext | 우리 세대의 손으로, 다음 세대의 지구를</title>
+<style>
+/* 기본 설정 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  color: #222;
+  background: #f6fff8;
+}
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+header h1 {
+  font-size: 1.5rem;
+  color: #2e7d32;
+  font-weight: 700;
+}
+nav a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #2e7d32;
+}
+
+/* 섹션 공통 */
+section {
+  min-height: 100vh;
+  padding: 8rem 10% 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+section:nth-child(even) {
+  background: #e9f5ec;
+}
+
+/* 소개 섹션 */
+#intro {
+  background: linear-gradient(to bottom right, #a8e6cf, #dcedc1);
+  color: #003300;
+  text-align: center;
+}
+#intro h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+#intro p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+.logo {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+/* 핵심활동 섹션 */
+#activity h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #2e7d32;
+}
+#activity p {
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+.activity-img {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 12px;
+  margin-top: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* 캠페인 참여 섹션 */
+#campaign {
+  text-align: center;
+}
+#campaign h2 {
+  font-size: 2.5rem;
+  color: #2e7d32;
+  margin-bottom: 1rem;
+}
+#campaign button {
+  padding: 0.8rem 1.8rem;
+  font-size: 1.1rem;
+  background: #2e7d32;
+  border: none;
+  color: #fff;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#campaign button:hover {
+  background: #1b5e20;
+}
+#campaign p {
+  margin-top: 1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 뉴스/스토리 섹션 */
+#news h2 {
+  font-size: 2.5rem;
+  color: #2e7d32;
+  margin-bottom: 2rem;
+}
+.news-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+.news-item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.news-item:hover {
+  transform: translateY(-5px);
+}
+.news-item h3 {
+  color: #1b5e20;
+  margin-bottom: 0.5rem;
+}
+.news-item p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #444;
+}
+
+/* 후원/문의 섹션 */
+#contact {
+  text-align: center;
+}
+#contact h2 {
+  font-size: 2.5rem;
+  color: #2e7d32;
+  margin-bottom: 1rem;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+input, textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+button.submit {
+  background: #2e7d32;
+  color: #fff;
+  padding: 0.8rem 1.8rem;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button.submit:hover {
+  background: #1b5e20;
+}
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #2e7d32;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+<header>
+  <h1>🌿 GreenNext</h1>
+  <nav>
+    <a href="#intro">소개</a>
+    <a href="#activity">핵심 활동</a>
+    <a href="#campaign">캠페인참여</a>
+    <a href="#news">뉴스/스토리</a>
+    <a href="#contact">후원/문의</a>
+  </nav>
+</header>
+
+<section id="intro">
+  <div class="logo">🌍</div>
+  <h2>우리 세대의 손으로, 다음 세대의 지구를</h2>
+  <p>
+    GreenNext는 고등학생들이 주축이 되어 만든 비영리 환경재단입니다.  
+    우리는 직접 행동하고, 기록하며, 미래 세대를 위한 지속 가능한 변화를 만들어갑니다.
+  </p>
+</section>
+
+<section id="activity">
+  <h2>학교 숲 되살리기 프로젝트 🌳</h2>
+  <p>
+    GreenNext의 핵심 활동은 <strong>“학교 숲 되살리기 프로젝트”</strong>입니다.  
+    버려진 학교 공간을 생태공간으로 바꾸고, 토종식물과 곤충이 어우러지는 작은 생태계를 만들어갑니다.  
+    학생들이 직접 설계하고 가꾸며, 매 학기마다 생태 변화를 관찰하고 기록합니다.
+  </p>
+  <img src="https://images.unsplash.com/photo-1523978591478-c753949ff840?auto=format&fit=crop&w=1200&q=80" alt="학교 숲 이미지" class="activity-img">
+</section>
+
+<section id="campaign">
+  <h2>캠페인 참여하기 🌱</h2>
+  <p>
+    당신의 손길이 미래의 숲을 만듭니다.  
+    아래 버튼을 눌러 GreenNext의 지역 캠페인에 참여하세요!
+  </p>
+  <button onclick="joinCampaign()">참여 신청</button>
+</section>
+
+<section id="news">
+  <h2>뉴스 & 스토리 📰</h2>
+  <div class="news-container">
+    <div class="news-item">
+      <h3>🌾 새 학기 첫 식재 행사!</h3>
+      <p>올봄, 서울시내 5개 고등학교에서 동시에 토종식물 심기 프로젝트가 진행되었습니다.</p>
+    </div>
+    <div class="news-item">
+      <h3>🐝 작은 숲, 큰 생명</h3>
+      <p>학교 화단에 꿀벌이 돌아왔습니다. 학생들이 직접 만든 꽃밭이 새로운 서식지가 되었습니다.</p>
+    </div>
+    <div class="news-item">
+      <h3>📱 생태지도 앱 런칭</h3>
+      <p>GreenNext가 학교별 생태공간을 기록하는 지도 앱을 베타 오픈했습니다.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>후원 및 문의 💚</h2>
+  <form onsubmit="submitForm(event)">
+    <input type="text" id="name" placeholder="이름" required>
+    <input type="email" id="email" placeholder="이메일" required>
+    <textarea id="message" rows="5" placeholder="문의 또는 메시지를 입력하세요" required></textarea>
+    <button class="submit" type="submit">보내기</button>
+  </form>
+</section>
+
+<footer>
+  © 2025 GreenNext | 우리 세대의 손으로, 다음 세대의 지구를.
+</footer>
+
+<script>
+function joinCampaign() {
+  alert("캠페인 참여 신청이 완료되었습니다! 함께 해주셔서 감사합니다 🌿");
+}
+
+function submitForm(event) {
+  event.preventDefault();
+  const name = document.getElementById("name").value;
+  alert(name + "님, 문의가 접수되었습니다. 빠른 시일 내에 연락드리겠습니다.");
+  event.target.reset();
+}
+</script>
+</body>
+</html>
